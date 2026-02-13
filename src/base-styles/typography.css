@@ -1,0 +1,46 @@
+body {
+  font: var(--font-preset-copy);
+}
+
+@media (max-width: 600px) {
+  :root {
+    --font-preset-heading-1: normal 700 1.5rem/1.25 'Segoe UI', Roboto;
+    --font-preset-copy: normal 300 1rem/1.25 'Segoe UI', Roboto;
+    --font-preset-copy-dense: normal 300 0.875rem/1.25 'Segoe UI', Roboto;
+    --font-preset-code: normal 400 0.875rem/1.25 'Chivo Mono', monospace;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1200px) {
+  :root {
+    --font-preset-heading-1: normal 700 2rem/1.25 'Segoe UI', Roboto;
+    --font-preset-copy: normal 300 1.125rem/1.25 'Segoe UI', Roboto;
+    --font-preset-copy-dense: normal 300 1rem/1.25 'Segoe UI', Roboto;
+    --font-preset-code: normal 400 0.875rem/1.25 'Chivo Mono', monospace;
+  }
+}
+
+@media (min-width: 1201px) {
+  :root {
+    --font-preset-heading-1: normal 700 2.5rem/1.25 'Segoe UI', Roboto;
+    --font-preset-copy: normal 300 1.25rem/1.25 'Segoe UI', Roboto;
+    --font-preset-copy-dense: normal 300 1rem/1.25 'Segoe UI', Roboto;
+    --font-preset-code: normal 400 0.875rem/1.25 'Chivo Mono', monospace;
+  }
+}
+
+h1 {
+  font: var(--font-preset-heading-1);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-titles);
+}
+
+code {
+  font: var(--font-preset-code);
+}
+
+a {
+  text-underline-offset: 0.25em;
+}

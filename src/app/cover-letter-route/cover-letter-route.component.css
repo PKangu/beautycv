@@ -1,0 +1,31 @@
+.main {
+  grid-column: col-start / col-end;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+
+}
+
+h1 {
+  margin-top: 0;
+}
+
+p {
+  margin: 0.5rem 0;
+}
+
+b {
+  color: var(--color-text-accent);
+}
+
+.signature {
+  width: 12rem;
+  margin-left: -1rem;
+}

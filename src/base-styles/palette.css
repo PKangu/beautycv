@@ -1,0 +1,13 @@
+:root {
+  --color-black: #000000;
+  --color-main: #00A9E9;
+
+  --color-light-background: #B6EBFF;
+  --color-dark-background: #003A50;
+
+  --color-text-on-dark: #ffffff;
+  
+  --color-accent: #2980B9;
+  --color-titles: #1B4F72;
+  --color-text-accent: #6e92c1;
+}

@@ -1,0 +1,21 @@
+/* You can add global styles to this file, and also import other style files */
+@import './base-styles/grid.css';
+@import './base-styles/palette.css';
+@import './base-styles/typography.css';
+@import './base-styles/icons.css';
+
+
+body, html {
+  margin: 0;
+  padding: 0;
+}
+
+@page {
+  size: a4;
+}
+
+@media print {
+  body {
+    font-size: 12pt;
+  }
+}

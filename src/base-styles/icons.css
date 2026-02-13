@@ -1,0 +1,92 @@
+.icon {
+  display: block;
+  width: 2em;
+  height: 2em;
+  background-color: currentColor;
+  mask-size: contain;
+  -webkit-mask-size: contain;
+  mask-position: center center;
+  -webkit-mask-position: center center;
+  mask-repeat: no-repeat;
+  -webkit-mask-repeat: no-repeat;
+}
+
+.icon--ai {
+  mask-image: url(/icons/ai.svg);
+  -webkit-mask-image: url(/icons/ai.svg);
+}
+
+.icon--calendar {
+  mask-image: url(/icons/calendar.svg);
+  -webkit-mask-image: url(/icons/calendar.svg);
+}
+
+.icon--cloud {
+  mask-image: url(/icons/cloud.svg);
+  -webkit-mask-image: url(/icons/cloud.svg);
+}
+
+.icon--database {
+  mask-image: url(/icons/database.svg);
+  -webkit-mask-image: url(/icons/database.svg);
+}
+
+.icon--groups {
+  mask-image: url(/icons/groups.svg);
+  -webkit-mask-image: url(/icons/groups.svg);
+}
+
+.icon--mail {
+  mask-image: url(/icons/mail.svg);
+  -webkit-mask-image: url(/icons/mail.svg);
+}
+
+.icon--platform {
+  mask-image: url(/icons/platform.svg);
+  -webkit-mask-image: url(/icons/platform.svg);
+}
+
+.icon--phone {
+  mask-image: url(/icons/phone.svg);
+  -webkit-mask-image: url(/icons/phone.svg);
+}
+
+.icon--position {
+  mask-image: url(/icons/position.svg);
+  -webkit-mask-image: url(/icons/position.svg);
+}
+
+.icon--post {
+  mask-image: url(/icons/post.svg);
+  -webkit-mask-image: url(/icons/post.svg);
+}
+
+.icon--empty-star {
+  mask-image: url(/icons/empty-star.svg);
+  -webkit-mask-image: url(/icons/empty-star.svg);
+}
+
+.icon--text {
+  mask-image: url(/icons/text.svg);
+  -webkit-mask-image: url(/icons/text.svg);
+}
+
+.icon--tools {
+  mask-image: url(/icons/tools.svg);
+  -webkit-mask-image: url(/icons/tools.svg);
+}
+
+.icon--trencher {
+  mask-image: url(/icons/trencher.svg);
+  -webkit-mask-image: url(/icons/trencher.svg);
+}
+
+.icon--world {
+  mask-image: url(/icons/world.svg);
+  -webkit-mask-image: url(/icons/world.svg);
+}
+
+.icon--work {
+  mask-image: url(/icons/work.svg);
+  -webkit-mask-image: url(/icons/work.svg);
+}

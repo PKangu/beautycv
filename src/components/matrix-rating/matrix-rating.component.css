@@ -1,0 +1,25 @@
+.matrix-rating {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+
+  i {
+    color: var(--color-accent);
+    font-size: .5em;
+    display: inline-flex;
+    text-align: end;
+  }
+
+}
+
+.matrix-rating--faded {
+  opacity: 0.3;
+  color: var(--color-text-secondary);
+}
+
+.matrix-rating__stars {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}

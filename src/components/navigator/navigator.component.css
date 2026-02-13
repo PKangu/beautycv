@@ -1,0 +1,32 @@
+.navigator {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+  }
+
+  .navigator-link {
+    display: block;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    color: inherit;
+    border-radius: var(--border-radius-small);
+  }
+
+  .navigator-link--active {
+    background-color: rgb(128, 128, 128);
+  }
+}
+
+@media print {
+  .navigator {
+    display: none;
+  }
+}

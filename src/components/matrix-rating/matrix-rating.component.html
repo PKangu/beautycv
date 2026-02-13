@@ -1,0 +1,8 @@
+<span class="matrix-rating">
+  {{ skill() }}
+  <span class="matrix-rating__stars">
+    @for (i of starsArray(); track $index) {
+      <i [class]="['icon', 'icon--empty-star', $index >= stars() ? 'matrix-rating--faded' : '']"></i>
+    }
+  </span>
+</span>

@@ -1,10 +1,10 @@
-import { Component, computed, input } from '@angular/core';
-import { b } from "../../../node_modules/.pnpm/@angular+common@19.2.5_@ang_ffe4079c190668fadb77fdf31d3b1f70/node_modules/@angular/common/common_module.d-Qx8B6pmN";
+import { Component, computed, input, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
   selector: 'app-matrix-rating',
   imports: [],
   templateUrl: './matrix-rating.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './matrix-rating.component.css'
 })
 export class MatrixRatingComponent {

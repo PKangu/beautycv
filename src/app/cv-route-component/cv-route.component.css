@@ -198,7 +198,27 @@ h1, h2, h3, h4, h5, h6, p {
 }
 
 @media print {
-  .experience-detail {
-    /* page-break-inside: avoid; */
+  .main {
+    --row-gap: 2rem;
+  }
+
+  /* start a new printed page so Education doesn't end up alone on the last one */
+  .section--print-break {
+    break-before: page;
+  }
+
+  /* never split a job entry across two pages */
+  .experience-list > div {
+    break-inside: avoid;
+    margin-bottom: 1.5rem;
+  }
+
+  /* airier skills block so page 2 is filled instead of ending half empty */
+  .skill-list {
+    row-gap: 2.5rem;
+  }
+
+  .skill-detail h3 {
+    margin-bottom: 0.25rem;
   }
 }

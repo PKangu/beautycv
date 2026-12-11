@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { CvRouteComponentComponent } from './cv-route.component';
+import { CvRouteComponent } from './cv-route.component';
 
-describe('CvRouteComponentComponent', () => {
-  let component: CvRouteComponentComponent;
-  let fixture: ComponentFixture<CvRouteComponentComponent>;
+describe('CvRouteComponent', () => {
+  let component: CvRouteComponent;
+  let fixture: ComponentFixture<CvRouteComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [CvRouteComponentComponent]
+      imports: [CvRouteComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(CvRouteComponentComponent);
+    fixture = TestBed.createComponent(CvRouteComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
